@@ -1,0 +1,28 @@
+{
+  "app": {
+    "title": "VIETTEL",
+    "headerColor": "",
+    "textColor": "white",
+    "statusBarColor": "#EF1724",
+    "leftButton": "none",
+    "textAlign": "left",
+    "actionBarHidden": false,
+    "hideAndroidBottomNavigationBar": false,
+    "hideIOSSafeAreaBottom": false,
+    "selfControlLoading": false,
+    "statusBar": "normal"
+  },
+  "debug": false,
+  "listCSS": [],
+  "listSyncJS": [],
+  "listAsyncJS": [],
+  "pages": [],
+  "template": {
+    "name": "zaui-shop",
+    "primaryColor": "",
+    "searchBar": true,
+    "orderValue": "500000",
+    "oaIDtoOpenChat": "https://zalo.me/viettel198",
+    "shippingFee": "30000"
+  }
+}
